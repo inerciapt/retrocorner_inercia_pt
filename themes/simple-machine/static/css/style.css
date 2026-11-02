@@ -419,108 +419,33 @@ dd {
     margin: 10mm;
   }
 
-  html,
+ /* Ensure the body and main containers utilize the full A5 width */
   body {
-    background: #ffffff !important;
-    color: #000000 !important;
-    max-width: none;
-    padding: 0;
-    margin: 0;
-    font-size: 10pt;
+    width: 100%;
+    font-size: 12pt; /* Slightly smaller font works best for A5 */
     line-height: 1.4;
+    background: transparent;
+    color: #000;
   }
 
-  main {
-    max-width: 100%;
-    padding: 0;
-  }
-
-  .site-header,
-  .site-footer,
-  .theme-toggle,
-  .print-button,
-  .back-link,
-  .wikipedia-divider,
-  .wikipedia-link {
+  /* Hide elements you don't want on the printed sheet (like navigation or the print button itself) */
+  .back-to-machines, 
+  .print-button, 
+  footer, 
+  header nav {
     display: none !important;
   }
 
-  a {
-    color: #000000 !important;
-    text-decoration: none;
+  /* Format tables or specification lists to fit the narrow layout */
+  table, .spec-list {
+    width: 100% !important;
+    max-width: 100% !important;
+    page-break-inside: avoid;
   }
 
-  .a-overline {
-    color: #000000 !important;
-    font-size: 7pt;
-    letter-spacing: 0.08em;
-  }
-
-  .machine {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 5mm;
-    align-items: start;
-  }
-
-  .machine .a-overline,
-  .machine h1 {
-    grid-column: 1 / -1;
-  }
-
-  .machine h1 {
-    margin: 0 0 4mm;
-    font-size: 16pt;
-    letter-spacing: -0.0275em;
-  }
-
-  .machine-image {
-    grid-column: 1;
-    grid-row: auto;
-    width: 100%;
-    margin: 0;
-    aspect-ratio: 1 / 1;
-    border-radius: 0;
-    border: none;
-    background: none;
-  }
-
-  .machine-details {
-    grid-column: 2;
-    grid-row: auto;
-  }
-
-  dl {
-    display: grid;
-    grid-template-columns: max-content 1fr;
-    gap: 1.2mm 4mm;
-    margin: 0 0 4mm;
-  }
-
-  dt {
-    color: #000000 !important;
-    font-size: 6.5pt;
-    letter-spacing: 0.06em;
-  }
-
-  dd {
-    font-size: 10pt;
-    margin: 0;
-  }
-
-  .content {
-    margin: 4mm 0 0;
-  }
-
-  .machine-qr {
-    width: 256px;
-  }
-
-  h1,
-  dl,
-  .machine-image,
-  .content,
-  .machine-qr {
-    break-inside: avoid;
+  /* Prevent images from overflowing the small page width */
+  img {
+    max-width: 100% !important;
+    height: auto !important;
   }
 }
