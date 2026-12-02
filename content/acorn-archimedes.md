@@ -6,7 +6,7 @@ processor: "ARM2"
 ram: "1 MB"
 storage: "Floppy or SCSI hard disk"
 slug: "acorn-archimedes"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Acorn_Archimedes"
 demozoo: "https://demozoo.org/platforms/35/"
 image: "images/acorn-archimedes.jpg"

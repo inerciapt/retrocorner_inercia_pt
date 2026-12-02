@@ -6,7 +6,7 @@ processor: "PowerPC G4"
 ram: "256 MB"
 storage: "20 GB hard disk"
 slug: "powerbook-g4"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/PowerBook_G4"
 demozoo: "https://demozoo.org/platforms/10/"
 image: "images/powerbook-g4.jpg"

@@ -6,7 +6,7 @@ processor: "MOS 6502"
 ram: "8 KB"
 storage: "Cassette"
 slug: "atari-800"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Atari_8-bit_family"
 demozoo: "https://demozoo.org/platforms/16/"
 image: "images/atari-800.jpg"

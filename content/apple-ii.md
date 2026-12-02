@@ -6,7 +6,7 @@ processor: "MOS 6502"
 ram: "4 KB"
 storage: "Cassette"
 slug: "apple-ii"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Apple_II"
 demozoo: "https://demozoo.org/platforms/67/"
 image: "images/apple-ii.jpg"

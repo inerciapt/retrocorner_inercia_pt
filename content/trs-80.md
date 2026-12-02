@@ -6,7 +6,7 @@ processor: "Zilog Z80"
 ram: "4 KB"
 storage: "Cassette"
 slug: "trs-80"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/TRS-80"
 demozoo: "https://demozoo.org/platforms/101/"
 image: "images/trs-80.jpg"

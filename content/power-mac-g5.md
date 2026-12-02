@@ -6,7 +6,7 @@ processor: "PowerPC G5"
 ram: "256 MB"
 storage: "80 GB hard disk"
 slug: "power-mac-g5"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Power_Mac_G5"
 demozoo: "https://demozoo.org/platforms/10/"
 image: "images/power-mac-g5.jpg"

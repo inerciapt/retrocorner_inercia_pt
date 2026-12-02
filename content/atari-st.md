@@ -6,7 +6,7 @@ processor: "Motorola 68000"
 ram: "512 KB"
 storage: "3.5-inch floppy"
 slug: "atari-st"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Atari_ST"
 demozoo: "https://demozoo.org/platforms/9/"
 image: "images/atari-st.jpg"

@@ -6,7 +6,7 @@ processor: "Intel 486SL"
 ram: "8 MB"
 storage: "120 MB hard disk"
 slug: "thinkpad-700c"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/ThinkPad"
 demozoo: "https://demozoo.org/platforms/4/"
 image: "images/thinkpad-700c.jpg"

@@ -6,7 +6,7 @@ processor: "PowerPC G4"
 ram: "256 MB"
 storage: "40 GB hard disk"
 slug: "imac-g4"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/IMac_G4"
 demozoo: "https://demozoo.org/platforms/10/"
 image: "images/imac-g4.jpg"

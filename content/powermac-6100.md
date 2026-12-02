@@ -6,7 +6,7 @@ processor: "PowerPC 601"
 ram: "8 MB"
 storage: "250 MB hard disk"
 slug: "powermac-6100"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Power_Macintosh"
 demozoo: "https://demozoo.org/platforms/94/"
 image: "images/powermac-6100.jpg"

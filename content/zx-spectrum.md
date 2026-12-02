@@ -6,7 +6,7 @@ processor: "Zilog Z80"
 ram: "16/48 KB"
 storage: "Cassette"
 slug: "zx-spectrum"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/ZX_Spectrum"
 demozoo: "https://demozoo.org/platforms/2/"
 image: "images/zx-spectrum.jpg"

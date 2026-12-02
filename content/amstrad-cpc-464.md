@@ -6,7 +6,7 @@ processor: "Zilog Z80"
 ram: "64 KB"
 storage: "Built-in cassette"
 slug: "amstrad-cpc-464"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Amstrad_CPC"
 demozoo: "https://demozoo.org/platforms/36/"
 image: "images/amstrad-cpc-464.jpg"

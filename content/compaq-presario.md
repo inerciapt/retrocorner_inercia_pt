@@ -6,7 +6,7 @@ processor: "Intel 486SX"
 ram: "4 MB"
 storage: "200 MB hard disk"
 slug: "compaq-presario"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Compaq_Presario"
 demozoo: "https://demozoo.org/platforms/4/"
 image: "images/compaq-presario.jpg"

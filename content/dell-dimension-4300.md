@@ -6,7 +6,7 @@ processor: "Intel Pentium 4"
 ram: "128 MB"
 storage: "40 GB hard disk"
 slug: "dell-dimension-4300"
-draft: false
+draft: true
 wikipedia: "https://en.wikipedia.org/wiki/Dell_Dimension"
 demozoo: "https://demozoo.org/platforms/1/"
 image: "images/dell-dimension-4300.jpg"
