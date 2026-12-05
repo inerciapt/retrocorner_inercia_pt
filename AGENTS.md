@@ -2,9 +2,9 @@
 
 ## Quick Facts
 
-- **Hugo binary**: `/tmp/hugo` (not globally installed), v0.148.2+extended
-- **Theme location**: `themes/simple-machine/` — root `layouts/` and `static/` are unused
-- **Content**: one Markdown file per machine in `content/`; `slug` field controls URL (`/<slug>/`)
+- **Hugo binary**: `/tmp/hugo`, v0.148.2+extended (local); CI uses 0.165.0
+- **Theme**: `themes/simple-machine/`; root `layouts/` and `static/` are unused
+- **Content**: one Markdown file per machine in `content/`; URL is `/<slug>/`
 - **Images**: source photos in `assets/images/` (NOT `static/`); Hugo resizes at build time
 - **QR codes**: generated natively by Hugo via `images.QR` at build time (no Node/npm)
 - **baseURL** (`https://retrocorner.loide.net/`) is the single source of truth for all URLs
